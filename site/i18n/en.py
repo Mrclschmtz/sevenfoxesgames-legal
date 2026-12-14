@@ -109,7 +109,7 @@ T = {
         "No ads, no tracking, no analytics tools",
         "No account, no sign-up – the app works completely offline",
         "All purchases and external links sit behind a parental gate (a maths problem)",
-        "One-time purchases instead of a subscription: bought means bought forever, on all the family's devices",
+        "One-time purchases instead of a subscription: bought means bought forever, on all devices that use the same Apple Account",
     ],
     "guide_kids_link": "Guide: what parents should look for in quiz apps",
     "k_privacy_link": "Quizerra Kids privacy policy",

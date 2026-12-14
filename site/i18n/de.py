@@ -114,7 +114,7 @@ T = {
         "Keine Werbung, kein Tracking, keine Analyse-Tools",
         "Kein Konto, keine Registrierung – die App funktioniert komplett offline",
         "Alle Käufe und externen Links liegen hinter einer Elternsicherung (Rechenaufgabe)",
-        "Einmalkäufe statt Abo: gekauft ist für immer gekauft, auf allen Geräten der Familie",
+        "Einmalkäufe statt Abo: gekauft ist für immer gekauft, auf allen Geräten mit derselben Apple-ID",
     ],
     "guide_kids_link": "Ratgeber: Worauf Eltern bei Quiz-Apps achten sollten",
     "k_privacy_link": "Datenschutzerklärung Quizerra Kids",

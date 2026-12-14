@@ -109,7 +109,7 @@ T = {
         "Sin publicidad, sin rastreo, sin herramientas de análisis",
         "Sin cuenta ni registro: la app funciona completamente sin conexión",
         "Todas las compras y enlaces externos están protegidos por un control parental (una operación matemática)",
-        "Compras únicas en lugar de suscripción: lo comprado es para siempre, en todos los dispositivos de la familia",
+        "Compras únicas en lugar de suscripción: lo comprado es para siempre, en todos los dispositivos con el mismo Apple ID",
     ],
     "guide_kids_link": "Guía: en qué deben fijarse los padres en las apps de preguntas",
     "k_privacy_link": "Política de privacidad de Quizerra Kids",

@@ -114,7 +114,7 @@ T = {
         "Pas de publicité, pas de pistage, pas d’outils d’analyse",
         "Pas de compte, pas d’inscription – l’app fonctionne entièrement hors ligne",
         "Tous les achats et liens externes se trouvent derrière un contrôle parental (petit calcul)",
-        "Des achats uniques plutôt qu’un abonnement : ce qui est acheté l’est pour toujours, sur tous les appareils de la famille",
+        "Des achats uniques plutôt qu’un abonnement : ce qui est acheté l’est pour toujours, sur tous les appareils utilisant le même identifiant Apple",
     ],
     "guide_kids_link": "Guide : à quoi les parents doivent faire attention dans les apps de quiz",
     "k_privacy_link": "Politique de confidentialité de Quizerra Kids",
