@@ -299,7 +299,7 @@ def page_kids(t, lang, url):
     stats = "".join(f"<li><b>{b}</b><span>{s}</span></li>" for b, s in t["k_stats"])
     ages = "".join(f"<li><h3>{h}</h3><p>{p}</p></li>" for h, p in t["k_ages"])
     parents = "".join(f"<li>{p}</li>" for p in t["k_parents"])
-    names = ["01-menu", "02-ageselect", "03-gameplay", "04-album", "05-results"]
+    names = ["01-menu", "02-ageselect", "03-gameplay", "04-album", "05-results", "06-stats"]
     content = f'''
 <section class="product-hero wrap">
   <div class="panel-copy">
@@ -692,8 +692,8 @@ document.querySelectorAll(".nf").forEach(function(s){{s.hidden=s.dataset.lang!==
 
 
 
-PRESS_KIDS_QUESTIONS = 880   # bei Kids 1.3 (Weltreise) auf 880 und die Kategorien auf 11 setzen, zusammen mit dem Store-Update
-PRESS_KIDS_CATEGORIES = 11
+PRESS_KIDS_QUESTIONS = {"de": "über 1.000", "en": "over 1,000"}   # seit Kids 1.5 (1.080 Fragen); bei neuen Kategorien Zahl der Kategorien anpassen
+PRESS_KIDS_CATEGORIES = 12
 PRESS_DIR = "/assets/press/quizerra-kids"
 
 PRESS_TEXT = {
@@ -763,7 +763,7 @@ PRESS_TEXT = {
 def page_press(t, lang, url):
     """Presseseite zu Quizerra Kids (unlisted, noindex). Deutsch und Englisch; es/fr zeigen den englischen Text."""
     P = PRESS_TEXT["de" if lang == "de" else "en"]
-    sub = dict(q=PRESS_KIDS_QUESTIONS, c=PRESS_KIDS_CATEGORIES)
+    sub = dict(q=PRESS_KIDS_QUESTIONS["de" if lang == "de" else "en"], c=PRESS_KIDS_CATEGORIES)
     facts_rows = "".join(f"<li><b>{k}:</b> {v.format(**sub)}</li>" for k, v in P["facts"])
     parents = "".join(f"<li>{x}</li>" for x in P["parents"])
     def files(folder, prefix, label):

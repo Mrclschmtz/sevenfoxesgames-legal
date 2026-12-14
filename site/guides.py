@@ -40,7 +40,7 @@ GUIDE_KIDS = {
         "example": [
             "Keine Werbung, kein Tracking, keine Analyse-Tools – die App steht in Apples Kids-Kategorie",
             "Kein Konto, keine Registrierung; die App funktioniert komplett offline",
-            "Zwei Altersstufen (6 bis 8 und 9 bis 12 Jahre) mit Vorlese-Knopf für Leseanfänger",
+            "Zwei Altersstufen (6 bis 8 und 9 bis 12 Jahre) mit Vorlese-Knopf für Leseanfänger, dazu passt sich die Schwierigkeit automatisch an",
             "Sticker fürs Album als Belohnung, freundliches Feedback bei falschen Antworten",
             "Vier Kategorien sind dauerhaft kostenlos; weitere lassen sich per Einmalkauf freischalten – nur hinter einer Elternsicherung",
         ],
@@ -94,7 +94,7 @@ GUIDE_KIDS = {
         "example": [
             "No ads, no tracking, no analytics tools – the app is in Apple’s Kids category",
             "No account, no sign-up; the app works completely offline",
-            "Two age levels (6 to 8 and 9 to 12) with a read-aloud button for early readers",
+            "Two age levels (6 to 8 and 9 to 12) with a read-aloud button for early readers, plus difficulty that adjusts automatically",
             "Stickers for the album as a reward, friendly feedback on wrong answers",
             "Four categories are free forever; more can be unlocked with a one-time purchase – only behind a parental gate",
         ],
@@ -147,7 +147,7 @@ GUIDE_KIDS = {
         "example": [
             "Sin publicidad, sin rastreo, sin herramientas de análisis: la app está en la categoría Niños de Apple",
             "Sin cuenta ni registro; la app funciona completamente sin conexión",
-            "Dos niveles de edad (de 6 a 8 y de 9 a 12 años) con botón de lectura en voz alta para los que empiezan a leer",
+            "Dos niveles de edad (de 6 a 8 y de 9 a 12 años) con botón de lectura en voz alta para los que empiezan a leer, y una dificultad que se ajusta sola",
             "Pegatinas para el álbum como recompensa y respuestas amables ante los errores",
             "Cuatro categorías son gratuitas para siempre; las demás se desbloquean con una compra única, siempre detrás de un control parental",
         ],
@@ -200,7 +200,7 @@ GUIDE_KIDS = {
         "example": [
             "Pas de publicité, pas de suivi, pas d’outils d’analyse – l’app figure dans la catégorie « Enfants » de l’App Store",
             "Pas de compte, pas d’inscription ; l’app fonctionne entièrement hors ligne",
-            "Deux tranches d’âge (6 à 8 ans et 9 à 12 ans) avec un bouton de lecture à voix haute pour les lecteurs débutants",
+            "Deux tranches d’âge (6 à 8 ans et 9 à 12 ans) avec un bouton de lecture à voix haute pour les lecteurs débutants, et une difficulté qui s’adapte toute seule",
             "Des autocollants pour l’album en récompense, des réactions bienveillantes aux mauvaises réponses",
             "Quatre catégories sont gratuites de façon permanente ; les autres se débloquent par un achat unique – uniquement derrière un contrôle parental",
         ],
