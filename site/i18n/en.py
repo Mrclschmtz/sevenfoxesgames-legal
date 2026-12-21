@@ -288,4 +288,10 @@ T = {
     'nf_c': 'Write to us',
     'nf_c_sub': 'If a link is broken, we will say thank you',
     'nf_hint': 'All three answers are correct.',
+    # Bitte um eine App-Store-Bewertung auf den drei App-Seiten (seit 22.12.2026)
+    'rate_eyebrow': 'Rate us',
+    'rate_link': 'Rate on the App Store',
+    'rate_text_q': 'Enjoying Quizerra? A quick rating on the App Store helps us a lot, so other quiz fans can find the app too. We’re a small independent studio, and every rating counts.',
+    'rate_text_k': 'Does your child enjoy quizzing with Ella? A quick rating on the App Store helps us a lot, so other families can find Quizerra Kids too. We’re a small independent studio, and every rating counts.',
+    'rate_text_b': 'Enjoying Bumblossom? A quick rating on the App Store helps us a lot, so others can discover the bees too. We’re a small independent studio, and every rating counts.',
 }

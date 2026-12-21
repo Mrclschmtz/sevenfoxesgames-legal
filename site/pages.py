@@ -91,6 +91,13 @@ def bumblossom_cta(t):
     return store_button(t, APP_STORE_BUMBLOSSOM, t["b_store_small"]) if BUMBLOSSOM_LIVE else f'<span class="soon">{t["b_soon"]}</span>'
 
 
+def rate_note(t, app):
+    """Bitte um eine App-Store-Bewertung (app: "q", "k" oder "b"); Link öffnet direkt das Bewertungsformular."""
+    href = {"q": APP_STORE_QUIZERRA, "k": APP_STORE_KIDS, "b": APP_STORE_BUMBLOSSOM}[app] + "?action=write-review"
+    return (f'<section class="section wrap">\n  <div class="note">\n    <p class="eyebrow">{t["rate_eyebrow"]}</p>\n'
+            f'    <p>{t["rate_text_" + app]}</p>\n    <p><a href="{href}" rel="noopener">&#9733; {t["rate_link"]}</a></p>\n  </div>\n</section>\n')
+
+
 def facts(items):
     return "<ul class=\"facts\">" + "".join(f"<li>{i}</li>" for i in items) + "</ul>"
 
@@ -277,6 +284,7 @@ def page_quizerra(t, lang, url):
   {gallery("quizerra", lang, names, t["q_gallery_alts"])}
 </section>
 
+{rate_note(t, "q")}
 <section class="section wrap">
   <div class="two-col">
     <div class="note">
@@ -370,6 +378,7 @@ def page_kids(t, lang, url):
   {gallery("kids", lang, names, t["k_gallery_alts"])}
 </section>
 
+{rate_note(t, "k")}
 <section class="section wrap">
   <div class="note">
     <p class="eyebrow">{t["support_eyebrow"]}</p>
@@ -471,6 +480,7 @@ def page_bumblossom(t, lang, url):
   {gallery("bumblossom", lang, names, t["b_gallery_alts"])}
 </section>
 
+{rate_note(t, "b")}
 <section class="section wrap">
   <div class="two-col">
     <div class="note">
