@@ -160,6 +160,8 @@ def footer_html(t, lang):
     for key, label in legal:
         href = url(key, lang) + (f"#{lang}" if key in CANONICAL_LANG else "")
         links.append(f'<a href="{href}">{label}</a>')
+    # Rücklink für die PeerPush-Verifizierung von Quizerra (einfacher Textlink, kein Bild von Drittanbietern)
+    links.append('<a href="https://peerpush.com/p/quizerra" target="_blank" rel="noopener">Quizerra on PeerPush</a>')
     return "\n        ".join(links)
 
 
