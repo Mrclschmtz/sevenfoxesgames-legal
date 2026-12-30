@@ -702,8 +702,8 @@ document.querySelectorAll(".nf").forEach(function(s){{s.hidden=s.dataset.lang!==
 
 
 
-PRESS_KIDS_QUESTIONS = {"de": "über 1.000", "en": "over 1,000"}   # seit Kids 1.5 (1.080 Fragen); bei neuen Kategorien Zahl der Kategorien anpassen
-PRESS_KIDS_CATEGORIES = 12
+PRESS_KIDS_QUESTIONS = {"de": "1.160", "en": "1,160"}   # seit Kids 1.6 (13 Kategorien); bei neuen Kategorien Zahl der Kategorien anpassen
+PRESS_KIDS_CATEGORIES = 13
 PRESS_DIR = "/assets/press/quizerra-kids"
 
 PRESS_TEXT = {
